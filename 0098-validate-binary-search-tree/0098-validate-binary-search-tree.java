@@ -14,19 +14,24 @@
  * }
  */
 class Solution {
-    public void help(TreeNode root ,ArrayList<Integer> list ){
-        if(root == null) return ;
-        help(root.left,list);
-        list.add(root.val);
-        help(root.right,list);
+    TreeNode prev = null;
+    public boolean help(TreeNode root  ){
+        if(root == null) return true;
+        boolean left = help(root.left);
+        if(prev == null) prev = root;
+        else{
+            if(prev.val >= root.val){
+                return false;
+            }
+            prev = root;
+        }
+        boolean right =help(root.right);
+        return left && right;
 
     }
     public boolean isValidBST(TreeNode root) {
-        ArrayList<Integer> list = new ArrayList<>();
-        help(root,list);
-        for(int i = 0 ; i<list.size()-1;i++){
-            if(!(list.get(i) < list.get(i+1))) return false;
-        }
-        return true;
+        boolean ans = help(root);
+        prev = null; 
+        return ans;
     }
 }
