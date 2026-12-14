@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0018-4sum) |
+| [0130-surrounded-regions](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0130-surrounded-regions) |
 | [0152-maximum-product-subarray](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0200-number-of-islands](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0209-minimum-size-subarray-sum) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0130-surrounded-regions](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0547-number-of-provinces) |
 ## Breadth-First Search
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0130-surrounded-regions](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0547-number-of-provinces) |
 ## Binary Tree
@@ -111,11 +114,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0547-number-of-provinces) |
 ## Matrix
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0200-number-of-islands) |
 ## Graph Theory
 |  |
