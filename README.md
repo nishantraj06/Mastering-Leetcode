@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0904-fruit-into-baskets](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0904-fruit-into-baskets) |
 | [1748-sum-of-unique-elements](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/1748-sum-of-unique-elements) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0303-range-sum-query-immutable) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0643-maximum-average-subarray-i](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0733-flood-fill](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0733-flood-fill) |
 | [0904-fruit-into-baskets](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0904-fruit-into-baskets) |
@@ -70,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0018-4sum) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/nishantraj06/Mastering-Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 ## Linked List
 |  |
 | ------- |
